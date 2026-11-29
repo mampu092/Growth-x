@@ -88,7 +88,7 @@ Without any of these, form submissions are saved to `localStorage` and the UI sa
 2. Turn on RLS with insert-only policies for `anon` on the lead and estimate tables.
 3. Set the two env vars, then run `npm i @supabase/supabase-js`. `src/lib/supabase.js` imports it lazily, so nothing breaks before this step.
 
-## Dynamis Studio
+## Dynamic Studio
 
 The studio composes banners **in the browser** on a canvas. It offers:
 - 6 directions, 3 formats and 3 treatments.
