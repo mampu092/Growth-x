@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+<defs>
+<linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#0b3a28"/><stop offset=".45" stop-color="#1f7a4e"/><stop offset="1" stop-color="#0a2f20"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+</defs>
+<path d="M140 90 L460 90 L470 140 L490 720 Q490 750 460 750 L140 750 Q110 750 110 720 L130 140 Z" fill="url(#p)"/>
+<path d="M140 90 L460 90 L470 140 L490 720 Q490 750 460 750 L140 750 Q110 750 110 720 L130 140 Z" fill="url(#sh)"/>
+<rect x="132" y="96" width="336" height="34" fill="#0a2a1d"/>
+<g fill="none" stroke="#c9e8b0" stroke-width="2" opacity=".6"><path d="M300 210c-60 40-60 120 0 160c60-40 60-120 0-160z"/><path d="M300 215v150"/></g>
+<text x="300" y="460" text-anchor="middle" font-family="Georgia,serif" font-size="58" fill="#f3e9cf">ASSAM</text>
+<text x="300" y="505" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="8" fill="#c9e8b0">GOLDEN TIPS</text>
+<rect x="210" y="560" width="180" height="2" fill="#c9e8b0" opacity=".6"/>
+<text x="300" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" fill="#f3e9cf">ORTHODOX · 250 g</text>
+</svg>
