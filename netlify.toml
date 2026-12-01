@@ -1,3 +1,8 @@
 [build]
-  command = ""
-  publish = "."
+  # The site is the self-contained, pre-built page in index.html. It is served
+  # as-is (re-bundling it with Vite would fail on its optional Supabase import),
+  # together with the static files in public/ (_headers, robots.txt, sitemap.xml,
+  # images, fonts). Only these files are published, not the whole repository.
+  command = "rm -rf dist && mkdir -p dist && cp -R public/. dist/ && cp index.html dist/index.html"
+  publish = "dist"
+# Security headers are defined in public/_headers
