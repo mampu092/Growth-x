@@ -1,4 +1,3 @@
 [build]
-  command = "npm run build"
-  publish = "dist"
-# Security headers are defined in public/_headers
+  command = ""
+  publish = "."
