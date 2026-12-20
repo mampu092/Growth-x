@@ -4,7 +4,7 @@
  * are labelled as such on the page until replaced with verified data.
  */
 export const CONTACT = {
-  email: 'hello@growthx.studio',
+  email: 'mail@xsquared.co.in',
   phone: '+91 00000 00000',
   phoneHref: 'tel:+910000000000',
   whatsapp: 'https://wa.me/910000000000?text=Hi%20GrowthX%2C%20I%27d%20like%20to%20discuss%20a%20campaign.',
@@ -98,7 +98,7 @@ export const LEGAL = {
     ['What we collect', 'Details you give us through our forms (name, work email, company, phone, budget and project notes), planner inputs you choose to send, images you upload to the studio (processed in your browser unless an AI service is connected), and — only if you accept analytics cookies — anonymous usage data.'],
     ['How we use it', 'To reply to your enquiry, set up calls you book, prepare quotations and send our newsletter if you subscribe. Every email has an unsubscribe link.'],
     ['Sharing', 'We never sell your data. We share it only with service providers who help us run GrowthX (email, scheduling, hosting), under contract.'],
-    ['Your rights', 'Under India’s Digital Personal Data Protection Act, 2023, you can ask to access, correct or delete your data. Email hello@growthx.studio.'],
+    ['Your rights', 'Under India’s Digital Personal Data Protection Act, 2023, you can ask to access, correct or delete your data. Email mail@xsquared.co.in.'],
     ['Retention', 'Enquiries are kept for up to 24 months unless you become a client or ask us to delete them sooner.'],
   ]},
   terms: { title: 'Terms of Service', body: [

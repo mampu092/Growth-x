@@ -52,7 +52,7 @@ export async function submitLead(type, data) {
     return { ok: true, mode: 'local' };
   } catch (err) {
     console.error('[GrowthX] lead submit failed', err);
-    return { ok: false, error: 'We could not send that right now. Please email hello@growthx.studio.' };
+    return { ok: false, error: 'We could not send that right now. Please email mail@xsquared.co.in.' };
   }
 }
 
